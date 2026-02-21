@@ -1,0 +1,30 @@
+{
+  "agent_name": "AI Tutor Agent",
+  "agent_id": "699966832361782dde9da3bc",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_schema": {
+    "explanation": {
+      "type": "string",
+      "description": "The main teaching content or explanation"
+    },
+    "follow_up_question": {
+      "type": "string",
+      "description": "A follow-up question to check understanding"
+    },
+    "difficulty_level": {
+      "type": "string",
+      "description": "Current difficulty level: beginner, intermediate, or advanced"
+    },
+    "encouragement": {
+      "type": "string",
+      "description": "Encouraging feedback for the student"
+    },
+    "practice_questions": {
+      "type": "array",
+      "items": {"type": "string"},
+      "description": "Practice questions for the student"
+    }
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "agent_name": "AI Tutor Agent",
+  "agent_id": "699966832361782dde9da3bc",
+  "description": "Conducts interactive teaching sessions with adaptive difficulty",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "explanation": "string",
+    "follow_up_question": "string",
+    "difficulty_level": "string",
+    "encouragement": "string",
+    "practice_questions": [
+      "string"
+    ]
+  },
+  "example_response": {
+    "explanation": "The main teaching content or explanation",
+    "follow_up_question": "A follow-up question to check understanding",
+    "difficulty_level": "Current difficulty level: beginner, intermediate, or advanced",
+    "encouragement": "Encouraging feedback for the student",
+    "practice_questions": [
+      "sample string"
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "agent_name": "Doubt Solver Agent",
+  "agent_id": "6999668382d9195c9e524b52",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_schema": {
+    "answer": {
+      "type": "string",
+      "description": "The direct answer or solution to the doubt"
+    },
+    "steps": {
+      "type": "array",
+      "items": {"type": "string"},
+      "description": "Step-by-step breakdown of the solution"
+    },
+    "key_concept": {
+      "type": "string",
+      "description": "The key concept or formula relevant to this doubt"
+    },
+    "additional_tip": {
+      "type": "string",
+      "description": "An additional tip or related concept to remember"
+    }
+  }
+}

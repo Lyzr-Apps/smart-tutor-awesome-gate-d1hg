@@ -1,0 +1,24 @@
+{
+  "agent_name": "Doubt Solver Agent",
+  "agent_id": "6999668382d9195c9e524b52",
+  "description": "Answers academic questions quickly with step-by-step solutions",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "answer": "string",
+    "steps": [
+      "string"
+    ],
+    "key_concept": "string",
+    "additional_tip": "string"
+  },
+  "example_response": {
+    "answer": "The direct answer or solution to the doubt",
+    "steps": [
+      "sample string"
+    ],
+    "key_concept": "The key concept or formula relevant to this doubt",
+    "additional_tip": "An additional tip or related concept to remember"
+  }
+}

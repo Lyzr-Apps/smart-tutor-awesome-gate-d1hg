@@ -1,0 +1,36 @@
+{
+  "agent_ids": {
+    "ai_tutor_agent": "699966832361782dde9da3bc",
+    "doubt_solver_agent": "6999668382d9195c9e524b52",
+    "study_planner_agent": "69996683bbc45d3372ca0b46"
+  },
+  "agents": [
+    {
+      "agent_id": "699966832361782dde9da3bc",
+      "name": "AI Tutor Agent",
+      "node_id": "ai_tutor_agent",
+      "agent_type": "json",
+      "image_output_config": null,
+      "voice_config": null,
+      "file_output": false
+    },
+    {
+      "agent_id": "6999668382d9195c9e524b52",
+      "name": "Doubt Solver Agent",
+      "node_id": "doubt_solver_agent",
+      "agent_type": "json",
+      "image_output_config": null,
+      "voice_config": null,
+      "file_output": false
+    },
+    {
+      "agent_id": "69996683bbc45d3372ca0b46",
+      "name": "Study Planner Agent",
+      "node_id": "study_planner_agent",
+      "agent_type": "json",
+      "image_output_config": null,
+      "voice_config": null,
+      "file_output": false
+    }
+  ]
+}

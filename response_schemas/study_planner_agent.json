@@ -1,0 +1,39 @@
+{
+  "agent_name": "Study Planner Agent",
+  "agent_id": "69996683bbc45d3372ca0b46",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_schema": {
+    "plan_title": {
+      "type": "string",
+      "description": "Title of the study plan"
+    },
+    "student_summary": {
+      "type": "string",
+      "description": "Summary of student details and goals"
+    },
+    "daily_tasks": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "day": {"type": "string", "description": "Day label like Day 1, Day 2"},
+          "topic": {"type": "string", "description": "Topic to study"},
+          "tasks": {"type": "string", "description": "Specific tasks for the day"},
+          "duration": {"type": "string", "description": "Estimated time needed"}
+        }
+      },
+      "description": "List of daily study tasks"
+    },
+    "tips": {
+      "type": "array",
+      "items": {"type": "string"},
+      "description": "Study tips and recommendations"
+    },
+    "difficulty_level": {
+      "type": "string",
+      "description": "Current difficulty level of the plan"
+    }
+  }
+}

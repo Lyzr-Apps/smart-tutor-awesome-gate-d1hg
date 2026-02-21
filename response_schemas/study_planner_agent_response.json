@@ -1,0 +1,40 @@
+{
+  "agent_name": "Study Planner Agent",
+  "agent_id": "69996683bbc45d3372ca0b46",
+  "description": "Creates personalized study plans based on student details and tracks progress",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "plan_title": "string",
+    "student_summary": "string",
+    "daily_tasks": [
+      {
+        "day": "string",
+        "topic": "string",
+        "tasks": "string",
+        "duration": "string"
+      }
+    ],
+    "tips": [
+      "string"
+    ],
+    "difficulty_level": "string"
+  },
+  "example_response": {
+    "plan_title": "Title of the study plan",
+    "student_summary": "Summary of student details and goals",
+    "daily_tasks": [
+      {
+        "day": "Day label like Day 1, Day 2",
+        "topic": "Topic to study",
+        "tasks": "Specific tasks for the day",
+        "duration": "Estimated time needed"
+      }
+    ],
+    "tips": [
+      "sample string"
+    ],
+    "difficulty_level": "Current difficulty level of the plan"
+  }
+}

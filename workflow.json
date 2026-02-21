@@ -1,0 +1,67 @@
+{
+  "workflow": {
+    "nodes": [
+      {"id": "input_learn", "type": "Input", "label": "Start Learning", "nodeCategory": "input"},
+      {"id": "input_doubt", "type": "Input", "label": "Ask a Doubt", "nodeCategory": "input"},
+      {"id": "input_planner", "type": "Input", "label": "Create Study Plan", "nodeCategory": "input"},
+      {"id": "ai_tutor_agent", "type": "Agent", "label": "AI Tutor Agent", "nodeCategory": "agent", "agent_id": "699966832361782dde9da3bc"},
+      {"id": "doubt_solver_agent", "type": "Agent", "label": "Doubt Solver Agent", "nodeCategory": "agent", "agent_id": "6999668382d9195c9e524b52"},
+      {"id": "study_planner_agent", "type": "Agent", "label": "Study Planner Agent", "nodeCategory": "agent", "agent_id": "69996683bbc45d3372ca0b46"},
+      {"id": "output_learn", "type": "Output", "label": "Lesson Response", "nodeCategory": "end"},
+      {"id": "output_doubt", "type": "Output", "label": "Doubt Answer", "nodeCategory": "end"},
+      {"id": "output_planner", "type": "Output", "label": "Study Plan", "nodeCategory": "end"}
+    ],
+    "edges": [
+      {"source": "input_learn", "target": "ai_tutor_agent"},
+      {"source": "input_doubt", "target": "doubt_solver_agent"},
+      {"source": "input_planner", "target": "study_planner_agent"},
+      {"source": "ai_tutor_agent", "target": "output_learn"},
+      {"source": "doubt_solver_agent", "target": "output_doubt"},
+      {"source": "study_planner_agent", "target": "output_planner"}
+    ]
+  },
+  "agents": [
+    {
+      "agent_id": "699966832361782dde9da3bc",
+      "name": "AI Tutor Agent",
+      "description": "Conducts interactive teaching sessions with adaptive difficulty",
+      "node_id": "ai_tutor_agent",
+      "provider_id": "openai",
+      "model": "gpt-4.1",
+      "temperature": 0.5,
+      "top_p": 0.95,
+      "agent_type": "json",
+      "image_output_config": null,
+      "voice_config": null,
+      "file_output": false
+    },
+    {
+      "agent_id": "6999668382d9195c9e524b52",
+      "name": "Doubt Solver Agent",
+      "description": "Answers academic questions quickly with step-by-step solutions",
+      "node_id": "doubt_solver_agent",
+      "provider_id": "openai",
+      "model": "gpt-4.1",
+      "temperature": 0.3,
+      "top_p": 1.0,
+      "agent_type": "json",
+      "image_output_config": null,
+      "voice_config": null,
+      "file_output": false
+    },
+    {
+      "agent_id": "69996683bbc45d3372ca0b46",
+      "name": "Study Planner Agent",
+      "description": "Creates personalized study plans based on student details and tracks progress",
+      "node_id": "study_planner_agent",
+      "provider_id": "openai",
+      "model": "gpt-4.1",
+      "temperature": 0.4,
+      "top_p": 0.95,
+      "agent_type": "json",
+      "image_output_config": null,
+      "voice_config": null,
+      "file_output": false
+    }
+  ]
+}
